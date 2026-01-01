@@ -74,5 +74,5 @@ Based on the analysis, I propose the following actions:
 * `dashboard/`: Power BI file (.pbix) and assets.
 
 ---
-*Author: Benjamin Akingbade*
-*LinkedIn: www.linkedin.com/in/benjamin-akingbade-306022251*
+* Author: Benjamin Akingbade 
+* www.linkedin.com/in/benjamin-akingbade-306022251 
