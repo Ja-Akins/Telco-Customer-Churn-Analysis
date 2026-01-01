@@ -4,9 +4,9 @@
 ![Dashboard Preview](dashboard/dashboard_screenshot_full.png)
 
 ## 📄 Executive Summary
-**Goal:** Identify key drivers of customer churn and recommend strategies to reduce the current **26.5% churn rate**.
-**Impact:** The analysis identified **~$139,000 in monthly recurring revenue (MRR)** currently at risk.
-**Key Result:** Discovered that **Month-to-Month contracts** and **New Customers (< 5 months tenure)** are the primary risk groups. Proposed a "90-Day Onboarding" strategy estimated to save significantly on acquisition costs.
+* **Goal:** Identify key drivers of customer churn and recommend strategies to reduce the current **26.5% churn rate**.
+* **Impact:** The analysis identified **~$139,000 in monthly recurring revenue (MRR)** currently at risk.
+* **Key Result:** Discovered that **Month-to-Month contracts** and **New Customers (< 5 months tenure)** are the primary risk groups. Proposed a "90-Day Onboarding" strategy estimated to save significantly on acquisition costs.
 
 ---
 
