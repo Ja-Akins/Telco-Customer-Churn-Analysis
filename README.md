@@ -38,7 +38,7 @@
 
 ### 1. The "Month 1" Cliff
 ![Tenure Chart](dashboard/tenure_chart_screenshot.png)
-* **Insight:** 60% of churn occurs within the first few months. The risk drops significantly after month 5.
+* **Insight:** about 40% of customers who churned left within their first 6 months. Churn rate falls gradually as tenure increases. 
 * **Takeaway:** If a customer survives the first half-year, they become loyal.
 
 ### 2. The Contract Trap
